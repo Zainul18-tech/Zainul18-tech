@@ -140,6 +140,7 @@ class Zainul:
   Generative AI Engineering: Foundations, RAG and Deployment <sub>(HCL GUVI)</sub><br/>
   Machine Learning Internship Certification<br/>
   Introduction to Internet of Things <sub>(NPTEL, Elite + Silver)</sub><br/>
+  Cloud Computing <sub>(NPTEL, Elite + Silver)</sub><br/>
   Full-Stack with Python and Django <sub>(Pinesphere Solutions)</sub>
 </p>
 
